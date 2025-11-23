@@ -1,0 +1,131 @@
+.dark-theme {
+    /*background: #1c1f24;
+    background: rgb(28, 31, 36);*/
+    color: white;
+    text-align: center;
+    font-family: 'Lucida Console', monospace;                                                                
+    background: linear-gradient(135deg, #23242a 70%, #100751 100%);
+
+
+}
+
+#dark-theme {
+    color: white;
+    text-align: center;
+    font-family: "Lucida Console", monospace;
+    margin: 0;
+}
+
+.items-right {
+    float: right;
+}
+
+.launch-button {
+    display: inline-block;
+}
+
+.repo-button {
+    display: inline-block;
+}
+
+.header {
+
+    /*background: rgb(28, 31, 36, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(31,38,135,0.2), inset 0 4px 20px rgba(255,255,255,0.3);
+    backdrop-filter: blur(8px) saturate(180%);
+    -webkit-backdrop-filter: blur(8px) saturate(180%);
+    padding: 15px;
+    padding-bottom: 10px;
+    margin: 10px;*/
+    padding: 20px;
+}
+
+.snap-sub-container {
+    height: 100%;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    padding-top: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-bottom: 20px;
+    /*--- glass effect ---
+    box-shadow: 0 8px 32px rgba(31,38,135,0.2), inset 0 4px 20px rgba(255,255,255,0.3);
+    backdrop-filter: blur(2px) saturate(180%);
+    padding-top: 250px;
+    /*--------------------*/
+
+}
+
+.content-container {
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(255, 255, 255, 0.2), inset 0 4px 20px rgba(255,255,255,0.3);
+    backdrop-filter: blur(4px) saturate(180%);
+    padding-bottom: 100px;
+
+
+}
+
+.text-block {
+    padding-top: 236px;
+    padding-bottom: 200px;
+}
+
+.topblock {
+    padding-top: 150px;
+    padding-bottom: 180px;
+}
+
+/*  
+.snap-container {
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.container::-webkit-scrollbar {
+    display: none;
+}*/
+
+
+
+.snap-container {
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.snap-container::-webkit-scrollbar {
+    display: none;
+}
+
+.banner-left {
+    font-size: 4rem;
+    text-shadow: 4px 4px rgb(114, 114, 0);
+    text-align: left;
+}
+
+.block-title {
+    font-size: 3rem;
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: normal;
+}
+
+.block-paragraph {
+    font-family: "Fauna One", serif;
+    font-size: 1rem;
+}
+
+
+
+/*for an element, width property defines the width of the element and padding defines the spacing
+around the contents of the element. If we add both then the padding value adds to the width and 
+the element becomes wider. In order to prevent this, we need to set (box-sizing: border-box;)*/
+
+/* outline offset defines the space around the boundary of an element within the outline */

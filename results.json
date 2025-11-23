@@ -1,0 +1,407 @@
+[
+    {
+        "section_name": "PHYSICS",
+        "sub_sections": [
+            {
+                "sub_section_name": "SECTION-A",
+                "sub_section_contents": [
+                    {
+                        "question_number": "1",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "2",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "3",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "4",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "5",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "6",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "7",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "8",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "9",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "10",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "11",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "12",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "13",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "14",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "15",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "16",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "17",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "18",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "19",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "20",
+                        "answer_key": "A"
+                    }
+                ]
+            },
+            {
+                "sub_section_name": "SECTION-B",
+                "sub_section_contents": [
+                    {
+                        "question_number": "1",
+                        "answer_key": "20.00"
+                    },
+                    {
+                        "question_number": "2",
+                        "answer_key": "10.00"
+                    },
+                    {
+                        "question_number": "3",
+                        "answer_key": "6.00"
+                    },
+                    {
+                        "question_number": "4",
+                        "answer_key": "1.00"
+                    },
+                    {
+                        "question_number": "5",
+                        "answer_key": "3"
+                    },
+                    {
+                        "question_number": "6",
+                        "answer_key": "3"
+                    },
+                    {
+                        "question_number": "7",
+                        "answer_key": "0"
+                    },
+                    {
+                        "question_number": "8",
+                        "answer_key": "4"
+                    },
+                    {
+                        "question_number": "9",
+                        "answer_key": "4.28"
+                    },
+                    {
+                        "question_number": "10",
+                        "answer_key": "0.25"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "section_name": "CHEMISTRY",
+        "sub_sections": [
+            {
+                "sub_section_name": "SECTION-A",
+                "sub_section_contents": [
+                    {
+                        "question_number": "1",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "2",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "3",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "4",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "5",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "6",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "7",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "8",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "9",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "10",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "11",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "12",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "13",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "14",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "15",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "16",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "17",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "18",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "19",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "20",
+                        "answer_key": "C"
+                    }
+                ]
+            },
+            {
+                "sub_section_name": "SECTION-B",
+                "sub_section_contents": [
+                    {
+                        "question_number": "1",
+                        "answer_key": "4"
+                    },
+                    {
+                        "question_number": "2",
+                        "answer_key": "6"
+                    },
+                    {
+                        "question_number": "3",
+                        "answer_key": "5"
+                    },
+                    {
+                        "question_number": "4",
+                        "answer_key": "8"
+                    },
+                    {
+                        "question_number": "5",
+                        "answer_key": "4"
+                    },
+                    {
+                        "question_number": "6",
+                        "answer_key": "6"
+                    },
+                    {
+                        "question_number": "7",
+                        "answer_key": "6"
+                    },
+                    {
+                        "question_number": "8",
+                        "answer_key": "4"
+                    },
+                    {
+                        "question_number": "9",
+                        "answer_key": "3"
+                    },
+                    {
+                        "question_number": "10",
+                        "answer_key": "6"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "section_name": "MATHEMATICS",
+        "sub_sections": [
+            {
+                "sub_section_name": "SECTION-A",
+                "sub_section_contents": [
+                    {
+                        "question_number": "1",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "2",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "3",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "4",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "5",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "6",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "7",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "8",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "9",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "10",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "11",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "12",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "13",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "14",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "15",
+                        "answer_key": "A"
+                    },
+                    {
+                        "question_number": "16",
+                        "answer_key": "B"
+                    },
+                    {
+                        "question_number": "17",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "18",
+                        "answer_key": "D"
+                    },
+                    {
+                        "question_number": "19",
+                        "answer_key": "C"
+                    },
+                    {
+                        "question_number": "20",
+                        "answer_key": "C"
+                    }
+                ]
+            },
+            {
+                "sub_section_name": "SECTION-B",
+                "sub_section_contents": [
+                    {
+                        "question_number": "1",
+                        "answer_key": "2.00"
+                    },
+                    {
+                        "question_number": "2",
+                        "answer_key": "6.00"
+                    },
+                    {
+                        "question_number": "3",
+                        "answer_key": "0.00"
+                    },
+                    {
+                        "question_number": "4",
+                        "answer_key": "1.00"
+                    },
+                    {
+                        "question_number": "5",
+                        "answer_key": "-1.00"
+                    },
+                    {
+                        "question_number": "6",
+                        "answer_key": "0.00"
+                    },
+                    {
+                        "question_number": "7",
+                        "answer_key": "6.00"
+                    },
+                    {
+                        "question_number": "8",
+                        "answer_key": "4.00"
+                    },
+                    {
+                        "question_number": "9",
+                        "answer_key": "0.50"
+                    },
+                    {
+                        "question_number": "10",
+                        "answer_key": "1.00"
+                    }
+                ]
+            }
+        ]
+    }
+]

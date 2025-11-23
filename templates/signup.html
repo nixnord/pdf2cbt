@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/static/styles.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+    </head>
+
+    <body class="dark-theme">
+        <h1 class="block-title">Create an Account</h1>
+
+        <form name="signup_form" action="{{ url_for('user.signup') }}" method="post">
+
+            <label for="username"><span class="block-paragraph">Username</span></label><br>
+            <input type="text" name="username" required><br>
+
+            <label for="email"><span class="block-paragraph">Email</span></label><br>
+            <input type="email" name="email" required><br>
+
+            <label for="password"><span class="block-paragraph">Password</span></label><br>
+            <input type="password" name="password" required><br>
+
+            <input type="submit" value="Sign Up">
+
+        </form>
+
+    </body>
+</html>

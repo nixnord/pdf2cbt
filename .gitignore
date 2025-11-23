@@ -1,0 +1,10 @@
+questions/
+__pycache__/
+user/__pycache__
+user/questions
+*.pdf
+*.jpg
+*.mp4
+user/*.pdf
+user/*.jpg
+user/*.mp4
